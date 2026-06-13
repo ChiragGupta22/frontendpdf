@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8000",
+  baseURL: "https://backendpdf-1-v3vo.onrender.com",
   withCredentials: true,
 });
 
