@@ -10,6 +10,7 @@ const AuthProvider = ({ children }) => {
     try {
       const res = await getMe();
       setUser(res.data.user);
+      console.log("auth data", res);
     } catch (error) {
       setUser(null);
     } finally {
